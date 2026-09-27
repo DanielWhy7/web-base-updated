@@ -1,1 +1,1 @@
-document.body.append('defer');
+console.log('defer script loaded');
