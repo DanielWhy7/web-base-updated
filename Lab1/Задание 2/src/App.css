@@ -1,26 +1,39 @@
-html, body, #root {
-  height: 100%;
-  margin: 0;
+/* Сброс отступов: контейнер прижат к левому верхнему углу страницы */
+html,
+body {
+    height: 100%;
+    margin: 0;
 }
 
-.container {
-  width: 700px;
-  height: 300px;
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  background-color: #f0f0f0;
+/* Контейнер 700x300: флекс-контейнер, элементы распределены по всей оси X */
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    width: 700px;
+    height: 300px;
 }
 
-.circle {
-  width: 100px;
-  height: 100px;
-  background-color: #DAA520;
-  border-radius: 50%;
+/* Элементы — круги 100x100 */
+.flex-container > div {
+    width: 100px;
+    height: 100px;
+    background-color: #daa520;
+    border-radius: 50%;
 }
 
-.container .circle:nth-child(1) { align-self: flex-start; }   /* top */
-.container .circle:nth-child(2) { align-self: center; }       /* middle */
-.container .circle:nth-child(3) { align-self: flex-end; }     /* bottom */
-.container .circle:nth-child(4) { align-self: center; }       /* middle */
-.container .circle:nth-child(5) { align-self: flex-start; }   /* top */
+/* 1-й и 5-й прижаты к верхнему краю оси Y */
+.flex-container > div:nth-child(1),
+.flex-container > div:nth-child(5) {
+    align-self: flex-start;
+}
+
+/* 2-й и 4-й посередине оси Y */
+.flex-container > div:nth-child(2),
+.flex-container > div:nth-child(4) {
+    align-self: center;
+}
+
+/* 3-й внизу оси Y */
+.flex-container > div:nth-child(3) {
+    align-self: flex-end;
+}
