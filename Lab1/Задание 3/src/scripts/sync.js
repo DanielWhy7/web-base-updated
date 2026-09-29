@@ -1,1 +1,1 @@
-console.log('sync script loaded');
+document.body.append('sync');
