@@ -7,7 +7,6 @@ export function romanToInteger(str) {
         const current = values[str[i]];
         const next = values[str[i + 1]];
 
-        // если следующее число больше текущего, текущее вычитается (IV, IX, XL и т.д.)
         result += next > current ? -current : current;
     }
 
